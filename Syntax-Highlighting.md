@@ -1,4 +1,3 @@
-# Syntax Highlighting
 Syntax Highlighting is really important during editing the code.
 We've added the ability to add syntax highlighting through SwiftyMonaco
 to Monaco Editor. Also, there are some default languages for syntax highlighting.
