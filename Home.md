@@ -10,3 +10,14 @@
 ## Features
 - [x] Syntax highlighting
 - [x] Automatic interface theme detection
+
+## Basic example
+```swift
+struct EditorView: View {
+    @State var text: String
+    
+    var body: some View {
+        SwiftyMonaco(text: $text)
+    }
+}
+```
